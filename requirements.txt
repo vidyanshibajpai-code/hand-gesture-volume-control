@@ -1,0 +1,18 @@
+# Core vision & ML
+opencv-python
+mediapipe==0.10.9
+numpy>=1.23.0,<2.0  # mediapipe 0.10.x is incompatible with numpy 2.0+
+
+# GUI automation (play/pause key)
+pyautogui
+
+# ── Windows-only audio control ──────────────────
+# Install these only on Windows:
+#   pip install pycaw comtypes
+pycaw; sys_platform == "win32"
+comtypes; sys_platform == "win32"
+
+# ── macOS / Linux ───────────────────────────────
+# macOS  : osascript is built-in (no extra package needed)
+# Linux  : ensure 'amixer' is installed:
+#            sudo apt install alsa-utils
